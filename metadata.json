@@ -1,0 +1,5 @@
+{
+  "name": "LitEnglish Vocab Trainer",
+  "description": "A bilingual vocabulary learning application with English-Lithuanian and Lithuanian-English modes, featuring text-to-speech pronunciation.",
+  "requestFramePermissions": []
+}
